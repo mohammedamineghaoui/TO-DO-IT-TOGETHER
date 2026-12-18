@@ -1,0 +1,32 @@
+{
+  "name": "together-planner",
+  "version": "1.0.0",
+  "description": "A private, real-time task planner for shared workspaces.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch server.js",
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test",
+    "test:browser": "node scripts/browser-check.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.0",
+    "file-type": "^21.0.0",
+    "helmet": "^8.1.0",
+    "lowdb": "^7.0.1",
+    "lucide": "npm:lucide-static@^0.577.0",
+    "multer": "^2.1.1",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0",
+    "socket.io-client": "^4.8.1"
+  }
+}
